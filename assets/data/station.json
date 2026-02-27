@@ -1,0 +1,2219 @@
+[
+  {
+    "id": "st_001",
+    "name": "Statiq JTM Mall Station",
+    "address": "JTM Mall, Jagatpura Road, Jaipur",
+    "latitude": 26.8467,
+    "longitude": 75.801,
+    "pricePerUnit": 15,
+    "totalSlots": 6,
+    "availableSlots": 4,
+    "connectors": 4,
+    "chargerTypes": [
+      "AC",
+      "DC"
+    ],
+    "isAvailable": true,
+    "rating": 4.8,
+    "totalRatings": 234,
+    "operatingHours": "24/7",
+    "amenities": [
+      "Mall",
+      "Food Court",
+      "Parking",
+      "WiFi"
+    ],
+    "network": "Statiq",
+    "powerOutput": "50 kW",
+    "image": "https://images.unsplash.com/photo-1601132359864-c9747c43a21b",
+    "lastUpdated": "2026-02-19T10:30:00Z",
+    "charger": [
+      {
+        "id": "st_001_c01",
+        "name": "Charger 01",
+        "type": "AC",
+        "powerOutput": "22 kW",
+        "pricePerUnit": 15,
+        "isAvailable": true,
+        "connectorType": "Type 2"
+      },
+      {
+        "id": "st_001_c02",
+        "name": "Charger 02",
+        "type": "AC",
+        "powerOutput": "22 kW",
+        "pricePerUnit": 15,
+        "isAvailable": true,
+        "connectorType": "Type 2"
+      },
+      {
+        "id": "st_001_c03",
+        "name": "Charger 03",
+        "type": "AC",
+        "powerOutput": "22 kW",
+        "pricePerUnit": 15,
+        "isAvailable": false,
+        "connectorType": "Type 2"
+      },
+      {
+        "id": "st_001_c04",
+        "name": "Charger 04",
+        "type": "DC",
+        "powerOutput": "50 kW",
+        "pricePerUnit": 15,
+        "isAvailable": true,
+        "connectorType": "CCS2"
+      },
+      {
+        "id": "st_001_c05",
+        "name": "Charger 05",
+        "type": "DC",
+        "powerOutput": "50 kW",
+        "pricePerUnit": 15,
+        "isAvailable": true,
+        "connectorType": "CHAdeMO"
+      },
+      {
+        "id": "st_001_c06",
+        "name": "Charger 06",
+        "type": "DC",
+        "powerOutput": "50 kW",
+        "pricePerUnit": 15,
+        "isAvailable": false,
+        "connectorType": "CCS2"
+      }
+    ]
+  },
+  {
+    "id": "st_002",
+    "name": "Ather Grid - Malviya Nagar",
+    "address": "Malviya Nagar Main Road, Jaipur",
+    "latitude": 26.853,
+    "longitude": 75.815,
+    "pricePerUnit": 12,
+    "totalSlots": 4,
+    "availableSlots": 0,
+    "connectors": 0,
+    "chargerTypes": [
+      "AC"
+    ],
+    "isAvailable": false,
+    "rating": 4.2,
+    "totalRatings": 89,
+    "operatingHours": "6 AM - 11 PM",
+    "amenities": [
+      "Cafe",
+      "Restroom"
+    ],
+    "network": "Ather",
+    "powerOutput": "22 kW",
+    "image": "https://images.unsplash.com/photo-1593941707882-a5bac6861d75",
+    "lastUpdated": "2026-02-19T10:30:00Z",
+    "charger": [
+      {
+        "id": "st_002_c01",
+        "name": "Charger 01",
+        "type": "AC",
+        "powerOutput": "22 kW",
+        "pricePerUnit": 12,
+        "isAvailable": false,
+        "connectorType": "Type 2"
+      },
+      {
+        "id": "st_002_c02",
+        "name": "Charger 02",
+        "type": "AC",
+        "powerOutput": "22 kW",
+        "pricePerUnit": 12,
+        "isAvailable": false,
+        "connectorType": "Type 2"
+      },
+      {
+        "id": "st_002_c03",
+        "name": "Charger 03",
+        "type": "AC",
+        "powerOutput": "22 kW",
+        "pricePerUnit": 12,
+        "isAvailable": false,
+        "connectorType": "Type 2"
+      },
+      {
+        "id": "st_002_c04",
+        "name": "Charger 04",
+        "type": "AC",
+        "powerOutput": "22 kW",
+        "pricePerUnit": 12,
+        "isAvailable": false,
+        "connectorType": "Type 2"
+      }
+    ]
+  },
+  {
+    "id": "st_003",
+    "name": "Tata Power - C Scheme",
+    "address": "Ashok Marg, C Scheme, Jaipur",
+    "latitude": 26.9124,
+    "longitude": 75.7873,
+    "pricePerUnit": 18,
+    "totalSlots": 8,
+    "availableSlots": 6,
+    "connectors": 6,
+    "chargerTypes": [
+      "AC",
+      "DC"
+    ],
+    "isAvailable": true,
+    "rating": 4.6,
+    "totalRatings": 312,
+    "operatingHours": "24/7",
+    "amenities": [
+      "Parking",
+      "Security",
+      "Restroom",
+      "WiFi"
+    ],
+    "network": "Tata Power",
+    "powerOutput": "100 kW",
+    "image": "https://images.unsplash.com/photo-1551836022-d5d88e9218df",
+    "lastUpdated": "2026-02-19T10:30:00Z",
+    "charger": [
+      {
+        "id": "st_003_c01",
+        "name": "Charger 01",
+        "type": "AC",
+        "powerOutput": "22 kW",
+        "pricePerUnit": 18,
+        "isAvailable": true,
+        "connectorType": "Type 2"
+      },
+      {
+        "id": "st_003_c02",
+        "name": "Charger 02",
+        "type": "AC",
+        "powerOutput": "22 kW",
+        "pricePerUnit": 18,
+        "isAvailable": true,
+        "connectorType": "Type 2"
+      },
+      {
+        "id": "st_003_c03",
+        "name": "Charger 03",
+        "type": "AC",
+        "powerOutput": "22 kW",
+        "pricePerUnit": 18,
+        "isAvailable": true,
+        "connectorType": "Type 2"
+      },
+      {
+        "id": "st_003_c04",
+        "name": "Charger 04",
+        "type": "AC",
+        "powerOutput": "22 kW",
+        "pricePerUnit": 18,
+        "isAvailable": false,
+        "connectorType": "Type 2"
+      },
+      {
+        "id": "st_003_c05",
+        "name": "Charger 05",
+        "type": "DC",
+        "powerOutput": "100 kW",
+        "pricePerUnit": 18,
+        "isAvailable": true,
+        "connectorType": "CCS2"
+      },
+      {
+        "id": "st_003_c06",
+        "name": "Charger 06",
+        "type": "DC",
+        "powerOutput": "100 kW",
+        "pricePerUnit": 18,
+        "isAvailable": true,
+        "connectorType": "CHAdeMO"
+      },
+      {
+        "id": "st_003_c07",
+        "name": "Charger 07",
+        "type": "DC",
+        "powerOutput": "100 kW",
+        "pricePerUnit": 18,
+        "isAvailable": true,
+        "connectorType": "CCS2"
+      },
+      {
+        "id": "st_003_c08",
+        "name": "Charger 08",
+        "type": "DC",
+        "powerOutput": "100 kW",
+        "pricePerUnit": 18,
+        "isAvailable": false,
+        "connectorType": "CHAdeMO"
+      }
+    ]
+  },
+  {
+    "id": "st_004",
+    "name": "BSES EV Point - Vaishali Nagar",
+    "address": "Vaishali Nagar, Jaipur",
+    "latitude": 26.901,
+    "longitude": 75.739,
+    "pricePerUnit": 10,
+    "totalSlots": 4,
+    "availableSlots": 2,
+    "connectors": 2,
+    "chargerTypes": [
+      "DC"
+    ],
+    "isAvailable": true,
+    "rating": 4.0,
+    "totalRatings": 67,
+    "operatingHours": "8 AM - 10 PM",
+    "amenities": [
+      "Parking"
+    ],
+    "network": "BSES",
+    "powerOutput": "50 kW",
+    "image": "https://images.unsplash.com/photo-1581091215367-59ab6f7bcb33",
+    "lastUpdated": "2026-02-19T10:30:00Z",
+    "charger": [
+      {
+        "id": "st_004_c01",
+        "name": "Charger 01",
+        "type": "DC",
+        "powerOutput": "50 kW",
+        "pricePerUnit": 10,
+        "isAvailable": true,
+        "connectorType": "CCS2"
+      },
+      {
+        "id": "st_004_c02",
+        "name": "Charger 02",
+        "type": "DC",
+        "powerOutput": "50 kW",
+        "pricePerUnit": 10,
+        "isAvailable": true,
+        "connectorType": "CHAdeMO"
+      },
+      {
+        "id": "st_004_c03",
+        "name": "Charger 03",
+        "type": "DC",
+        "powerOutput": "50 kW",
+        "pricePerUnit": 10,
+        "isAvailable": false,
+        "connectorType": "CCS2"
+      },
+      {
+        "id": "st_004_c04",
+        "name": "Charger 04",
+        "type": "DC",
+        "powerOutput": "50 kW",
+        "pricePerUnit": 10,
+        "isAvailable": false,
+        "connectorType": "CHAdeMO"
+      }
+    ]
+  },
+  {
+    "id": "st_005",
+    "name": "Statiq - World Trade Park",
+    "address": "World Trade Park, Malviya Nagar, Jaipur",
+    "latitude": 26.8624,
+    "longitude": 75.8057,
+    "pricePerUnit": 16,
+    "totalSlots": 10,
+    "availableSlots": 7,
+    "connectors": 7,
+    "chargerTypes": [
+      "AC",
+      "DC"
+    ],
+    "isAvailable": true,
+    "rating": 4.9,
+    "totalRatings": 456,
+    "operatingHours": "10 AM - 10 PM",
+    "amenities": [
+      "Mall",
+      "Food Court",
+      "Parking",
+      "WiFi",
+      "Restroom"
+    ],
+    "network": "Statiq",
+    "powerOutput": "150 kW",
+    "image": "https://images.unsplash.com/photo-1628177142898-93e36e4e3c2f",
+    "lastUpdated": "2026-02-19T10:30:00Z",
+    "charger": [
+      {
+        "id": "st_005_c01",
+        "name": "Charger 01",
+        "type": "AC",
+        "powerOutput": "22 kW",
+        "pricePerUnit": 16,
+        "isAvailable": true,
+        "connectorType": "Type 2"
+      },
+      {
+        "id": "st_005_c02",
+        "name": "Charger 02",
+        "type": "AC",
+        "powerOutput": "22 kW",
+        "pricePerUnit": 16,
+        "isAvailable": true,
+        "connectorType": "Type 2"
+      },
+      {
+        "id": "st_005_c03",
+        "name": "Charger 03",
+        "type": "AC",
+        "powerOutput": "22 kW",
+        "pricePerUnit": 16,
+        "isAvailable": true,
+        "connectorType": "Type 2"
+      },
+      {
+        "id": "st_005_c04",
+        "name": "Charger 04",
+        "type": "AC",
+        "powerOutput": "22 kW",
+        "pricePerUnit": 16,
+        "isAvailable": false,
+        "connectorType": "Type 2"
+      },
+      {
+        "id": "st_005_c05",
+        "name": "Charger 05",
+        "type": "AC",
+        "powerOutput": "22 kW",
+        "pricePerUnit": 16,
+        "isAvailable": false,
+        "connectorType": "Type 2"
+      },
+      {
+        "id": "st_005_c06",
+        "name": "Charger 06",
+        "type": "DC",
+        "powerOutput": "150 kW",
+        "pricePerUnit": 16,
+        "isAvailable": true,
+        "connectorType": "CCS2"
+      },
+      {
+        "id": "st_005_c07",
+        "name": "Charger 07",
+        "type": "DC",
+        "powerOutput": "150 kW",
+        "pricePerUnit": 16,
+        "isAvailable": true,
+        "connectorType": "CHAdeMO"
+      },
+      {
+        "id": "st_005_c08",
+        "name": "Charger 08",
+        "type": "DC",
+        "powerOutput": "150 kW",
+        "pricePerUnit": 16,
+        "isAvailable": true,
+        "connectorType": "CCS2"
+      },
+      {
+        "id": "st_005_c09",
+        "name": "Charger 09",
+        "type": "DC",
+        "powerOutput": "150 kW",
+        "pricePerUnit": 16,
+        "isAvailable": true,
+        "connectorType": "CHAdeMO"
+      },
+      {
+        "id": "st_005_c10",
+        "name": "Charger 10",
+        "type": "DC",
+        "powerOutput": "150 kW",
+        "pricePerUnit": 16,
+        "isAvailable": false,
+        "connectorType": "CCS2"
+      }
+    ]
+  },
+  {
+    "id": "st_006",
+    "name": "Charge Zone - Mansarovar Metro",
+    "address": "Mansarovar Metro Station, Jaipur",
+    "latitude": 26.8535,
+    "longitude": 75.763,
+    "pricePerUnit": 11,
+    "totalSlots": 6,
+    "availableSlots": 3,
+    "connectors": 3,
+    "chargerTypes": [
+      "AC",
+      "DC"
+    ],
+    "isAvailable": true,
+    "rating": 4.3,
+    "totalRatings": 143,
+    "operatingHours": "6 AM - 11 PM",
+    "amenities": [
+      "Metro Station",
+      "Parking",
+      "Restroom"
+    ],
+    "network": "Charge Zone",
+    "powerOutput": "50 kW",
+    "image": "https://images.unsplash.com/photo-1581091215367-59ab6f7bcb33",
+    "lastUpdated": "2026-02-19T10:30:00Z",
+    "charger": [
+      {
+        "id": "st_006_c01",
+        "name": "Charger 01",
+        "type": "AC",
+        "powerOutput": "22 kW",
+        "pricePerUnit": 11,
+        "isAvailable": true,
+        "connectorType": "Type 2"
+      },
+      {
+        "id": "st_006_c02",
+        "name": "Charger 02",
+        "type": "AC",
+        "powerOutput": "22 kW",
+        "pricePerUnit": 11,
+        "isAvailable": false,
+        "connectorType": "Type 2"
+      },
+      {
+        "id": "st_006_c03",
+        "name": "Charger 03",
+        "type": "AC",
+        "powerOutput": "22 kW",
+        "pricePerUnit": 11,
+        "isAvailable": false,
+        "connectorType": "Type 2"
+      },
+      {
+        "id": "st_006_c04",
+        "name": "Charger 04",
+        "type": "DC",
+        "powerOutput": "50 kW",
+        "pricePerUnit": 11,
+        "isAvailable": true,
+        "connectorType": "CCS2"
+      },
+      {
+        "id": "st_006_c05",
+        "name": "Charger 05",
+        "type": "DC",
+        "powerOutput": "50 kW",
+        "pricePerUnit": 11,
+        "isAvailable": true,
+        "connectorType": "CHAdeMO"
+      },
+      {
+        "id": "st_006_c06",
+        "name": "Charger 06",
+        "type": "DC",
+        "powerOutput": "50 kW",
+        "pricePerUnit": 11,
+        "isAvailable": false,
+        "connectorType": "CCS2"
+      }
+    ]
+  },
+  {
+    "id": "st_007",
+    "name": "Tata Power - Sindhi Camp",
+    "address": "Sindhi Camp Bus Stand, Jaipur",
+    "latitude": 26.9196,
+    "longitude": 75.7901,
+    "pricePerUnit": 14,
+    "totalSlots": 5,
+    "availableSlots": 0,
+    "connectors": 0,
+    "chargerTypes": [
+      "AC"
+    ],
+    "isAvailable": false,
+    "rating": 3.9,
+    "totalRatings": 54,
+    "operatingHours": "24/7",
+    "amenities": [
+      "Bus Stand",
+      "Restroom"
+    ],
+    "network": "Tata Power",
+    "powerOutput": "22 kW",
+    "image": "https://images.unsplash.com/photo-1503376780353-7e6692767b70",
+    "lastUpdated": "2026-02-19T10:30:00Z",
+    "charger": [
+      {
+        "id": "st_007_c01",
+        "name": "Charger 01",
+        "type": "AC",
+        "powerOutput": "22 kW",
+        "pricePerUnit": 14,
+        "isAvailable": false,
+        "connectorType": "Type 2"
+      },
+      {
+        "id": "st_007_c02",
+        "name": "Charger 02",
+        "type": "AC",
+        "powerOutput": "22 kW",
+        "pricePerUnit": 14,
+        "isAvailable": false,
+        "connectorType": "Type 2"
+      },
+      {
+        "id": "st_007_c03",
+        "name": "Charger 03",
+        "type": "AC",
+        "powerOutput": "22 kW",
+        "pricePerUnit": 14,
+        "isAvailable": false,
+        "connectorType": "Type 2"
+      },
+      {
+        "id": "st_007_c04",
+        "name": "Charger 04",
+        "type": "AC",
+        "powerOutput": "22 kW",
+        "pricePerUnit": 14,
+        "isAvailable": false,
+        "connectorType": "Type 2"
+      },
+      {
+        "id": "st_007_c05",
+        "name": "Charger 05",
+        "type": "AC",
+        "powerOutput": "22 kW",
+        "pricePerUnit": 14,
+        "isAvailable": false,
+        "connectorType": "Type 2"
+      }
+    ]
+  },
+  {
+    "id": "st_008",
+    "name": "Statiq - Pink Square Mall",
+    "address": "Pink Square Mall, Raja Park, Jaipur",
+    "latitude": 26.9015,
+    "longitude": 75.8201,
+    "pricePerUnit": 15,
+    "totalSlots": 8,
+    "availableSlots": 5,
+    "connectors": 5,
+    "chargerTypes": [
+      "AC",
+      "DC"
+    ],
+    "isAvailable": true,
+    "rating": 4.5,
+    "totalRatings": 198,
+    "operatingHours": "10 AM - 9 PM",
+    "amenities": [
+      "Mall",
+      "Food Court",
+      "Parking",
+      "WiFi"
+    ],
+    "network": "Statiq",
+    "powerOutput": "50 kW",
+    "image": "https://images.unsplash.com/photo-1628177142898-93e36e4e3c2f",
+    "lastUpdated": "2026-02-19T10:30:00Z",
+    "charger": [
+      {
+        "id": "st_008_c01",
+        "name": "Charger 01",
+        "type": "AC",
+        "powerOutput": "22 kW",
+        "pricePerUnit": 15,
+        "isAvailable": true,
+        "connectorType": "Type 2"
+      },
+      {
+        "id": "st_008_c02",
+        "name": "Charger 02",
+        "type": "AC",
+        "powerOutput": "22 kW",
+        "pricePerUnit": 15,
+        "isAvailable": true,
+        "connectorType": "Type 2"
+      },
+      {
+        "id": "st_008_c03",
+        "name": "Charger 03",
+        "type": "AC",
+        "powerOutput": "22 kW",
+        "pricePerUnit": 15,
+        "isAvailable": false,
+        "connectorType": "Type 2"
+      },
+      {
+        "id": "st_008_c04",
+        "name": "Charger 04",
+        "type": "AC",
+        "powerOutput": "22 kW",
+        "pricePerUnit": 15,
+        "isAvailable": false,
+        "connectorType": "Type 2"
+      },
+      {
+        "id": "st_008_c05",
+        "name": "Charger 05",
+        "type": "DC",
+        "powerOutput": "50 kW",
+        "pricePerUnit": 15,
+        "isAvailable": true,
+        "connectorType": "CCS2"
+      },
+      {
+        "id": "st_008_c06",
+        "name": "Charger 06",
+        "type": "DC",
+        "powerOutput": "50 kW",
+        "pricePerUnit": 15,
+        "isAvailable": true,
+        "connectorType": "CHAdeMO"
+      },
+      {
+        "id": "st_008_c07",
+        "name": "Charger 07",
+        "type": "DC",
+        "powerOutput": "50 kW",
+        "pricePerUnit": 15,
+        "isAvailable": true,
+        "connectorType": "CCS2"
+      },
+      {
+        "id": "st_008_c08",
+        "name": "Charger 08",
+        "type": "DC",
+        "powerOutput": "50 kW",
+        "pricePerUnit": 15,
+        "isAvailable": false,
+        "connectorType": "CHAdeMO"
+      }
+    ]
+  },
+  {
+    "id": "st_009",
+    "name": "Ather Grid - Bani Park",
+    "address": "Bani Park, Near Statue Circle, Jaipur",
+    "latitude": 26.926,
+    "longitude": 75.789,
+    "pricePerUnit": 13,
+    "totalSlots": 3,
+    "availableSlots": 1,
+    "connectors": 1,
+    "chargerTypes": [
+      "AC"
+    ],
+    "isAvailable": true,
+    "rating": 4.1,
+    "totalRatings": 76,
+    "operatingHours": "7 AM - 11 PM",
+    "amenities": [
+      "Cafe",
+      "Parking"
+    ],
+    "network": "Ather",
+    "powerOutput": "22 kW",
+    "image": "https://images.unsplash.com/photo-1593941707882-a5bac6861d75",
+    "lastUpdated": "2026-02-19T10:30:00Z",
+    "charger": [
+      {
+        "id": "st_009_c01",
+        "name": "Charger 01",
+        "type": "AC",
+        "powerOutput": "22 kW",
+        "pricePerUnit": 13,
+        "isAvailable": true,
+        "connectorType": "Type 2"
+      },
+      {
+        "id": "st_009_c02",
+        "name": "Charger 02",
+        "type": "AC",
+        "powerOutput": "22 kW",
+        "pricePerUnit": 13,
+        "isAvailable": false,
+        "connectorType": "Type 2"
+      },
+      {
+        "id": "st_009_c03",
+        "name": "Charger 03",
+        "type": "AC",
+        "powerOutput": "22 kW",
+        "pricePerUnit": 13,
+        "isAvailable": false,
+        "connectorType": "Type 2"
+      }
+    ]
+  },
+  {
+    "id": "st_010",
+    "name": "REIL Charging Hub - Sitapura",
+    "address": "Sitapura Industrial Area, Jaipur",
+    "latitude": 26.7998,
+    "longitude": 75.8562,
+    "pricePerUnit": 9,
+    "totalSlots": 12,
+    "availableSlots": 10,
+    "connectors": 10,
+    "chargerTypes": [
+      "AC",
+      "DC"
+    ],
+    "isAvailable": true,
+    "rating": 4.7,
+    "totalRatings": 321,
+    "operatingHours": "24/7",
+    "amenities": [
+      "Parking",
+      "Security",
+      "Restroom",
+      "WiFi",
+      "Cafeteria"
+    ],
+    "network": "REIL",
+    "powerOutput": "150 kW",
+    "image": "https://images.unsplash.com/photo-1592833159155-c62df1b65634",
+    "lastUpdated": "2026-02-19T10:30:00Z",
+    "charger": [
+      {
+        "id": "st_010_c01",
+        "name": "Charger 01",
+        "type": "AC",
+        "powerOutput": "22 kW",
+        "pricePerUnit": 9,
+        "isAvailable": true,
+        "connectorType": "Type 2"
+      },
+      {
+        "id": "st_010_c02",
+        "name": "Charger 02",
+        "type": "AC",
+        "powerOutput": "22 kW",
+        "pricePerUnit": 9,
+        "isAvailable": true,
+        "connectorType": "Type 2"
+      },
+      {
+        "id": "st_010_c03",
+        "name": "Charger 03",
+        "type": "AC",
+        "powerOutput": "22 kW",
+        "pricePerUnit": 9,
+        "isAvailable": true,
+        "connectorType": "Type 2"
+      },
+      {
+        "id": "st_010_c04",
+        "name": "Charger 04",
+        "type": "AC",
+        "powerOutput": "22 kW",
+        "pricePerUnit": 9,
+        "isAvailable": true,
+        "connectorType": "Type 2"
+      },
+      {
+        "id": "st_010_c05",
+        "name": "Charger 05",
+        "type": "AC",
+        "powerOutput": "22 kW",
+        "pricePerUnit": 9,
+        "isAvailable": true,
+        "connectorType": "Type 2"
+      },
+      {
+        "id": "st_010_c06",
+        "name": "Charger 06",
+        "type": "AC",
+        "powerOutput": "22 kW",
+        "pricePerUnit": 9,
+        "isAvailable": false,
+        "connectorType": "Type 2"
+      },
+      {
+        "id": "st_010_c07",
+        "name": "Charger 07",
+        "type": "DC",
+        "powerOutput": "150 kW",
+        "pricePerUnit": 9,
+        "isAvailable": true,
+        "connectorType": "CCS2"
+      },
+      {
+        "id": "st_010_c08",
+        "name": "Charger 08",
+        "type": "DC",
+        "powerOutput": "150 kW",
+        "pricePerUnit": 9,
+        "isAvailable": true,
+        "connectorType": "CHAdeMO"
+      },
+      {
+        "id": "st_010_c09",
+        "name": "Charger 09",
+        "type": "DC",
+        "powerOutput": "150 kW",
+        "pricePerUnit": 9,
+        "isAvailable": true,
+        "connectorType": "CCS2"
+      },
+      {
+        "id": "st_010_c10",
+        "name": "Charger 10",
+        "type": "DC",
+        "powerOutput": "150 kW",
+        "pricePerUnit": 9,
+        "isAvailable": true,
+        "connectorType": "CHAdeMO"
+      },
+      {
+        "id": "st_010_c11",
+        "name": "Charger 11",
+        "type": "DC",
+        "powerOutput": "150 kW",
+        "pricePerUnit": 9,
+        "isAvailable": true,
+        "connectorType": "CCS2"
+      },
+      {
+        "id": "st_010_c12",
+        "name": "Charger 12",
+        "type": "DC",
+        "powerOutput": "150 kW",
+        "pricePerUnit": 9,
+        "isAvailable": false,
+        "connectorType": "CHAdeMO"
+      }
+    ]
+  },
+  {
+    "id": "st_011",
+    "name": "Charge Zone - Tonk Road",
+    "address": "Tonk Road, Near Durgapura, Jaipur",
+    "latitude": 26.8312,
+    "longitude": 75.809,
+    "pricePerUnit": 12,
+    "totalSlots": 6,
+    "availableSlots": 4,
+    "connectors": 4,
+    "chargerTypes": [
+      "DC"
+    ],
+    "isAvailable": true,
+    "rating": 4.4,
+    "totalRatings": 112,
+    "operatingHours": "6 AM - 12 AM",
+    "amenities": [
+      "Parking",
+      "Restroom"
+    ],
+    "network": "Charge Zone",
+    "powerOutput": "60 kW",
+    "image": "https://images.unsplash.com/photo-1581091215367-59ab6f7bcb33",
+    "lastUpdated": "2026-02-19T10:30:00Z",
+    "charger": [
+      {
+        "id": "st_011_c01",
+        "name": "Charger 01",
+        "type": "DC",
+        "powerOutput": "60 kW",
+        "pricePerUnit": 12,
+        "isAvailable": true,
+        "connectorType": "CCS2"
+      },
+      {
+        "id": "st_011_c02",
+        "name": "Charger 02",
+        "type": "DC",
+        "powerOutput": "60 kW",
+        "pricePerUnit": 12,
+        "isAvailable": true,
+        "connectorType": "CHAdeMO"
+      },
+      {
+        "id": "st_011_c03",
+        "name": "Charger 03",
+        "type": "DC",
+        "powerOutput": "60 kW",
+        "pricePerUnit": 12,
+        "isAvailable": true,
+        "connectorType": "CCS2"
+      },
+      {
+        "id": "st_011_c04",
+        "name": "Charger 04",
+        "type": "DC",
+        "powerOutput": "60 kW",
+        "pricePerUnit": 12,
+        "isAvailable": true,
+        "connectorType": "CHAdeMO"
+      },
+      {
+        "id": "st_011_c05",
+        "name": "Charger 05",
+        "type": "DC",
+        "powerOutput": "60 kW",
+        "pricePerUnit": 12,
+        "isAvailable": false,
+        "connectorType": "CCS2"
+      },
+      {
+        "id": "st_011_c06",
+        "name": "Charger 06",
+        "type": "DC",
+        "powerOutput": "60 kW",
+        "pricePerUnit": 12,
+        "isAvailable": false,
+        "connectorType": "CHAdeMO"
+      }
+    ]
+  },
+  {
+    "id": "st_012",
+    "name": "Statiq - Jaipur Airport",
+    "address": "Jaipur International Airport, Jaipur",
+    "latitude": 26.8242,
+    "longitude": 75.8122,
+    "pricePerUnit": 20,
+    "totalSlots": 10,
+    "availableSlots": 8,
+    "connectors": 8,
+    "chargerTypes": [
+      "AC",
+      "DC"
+    ],
+    "isAvailable": true,
+    "rating": 4.9,
+    "totalRatings": 567,
+    "operatingHours": "24/7",
+    "amenities": [
+      "Airport",
+      "Parking",
+      "WiFi",
+      "Restroom",
+      "Cafeteria",
+      "Security"
+    ],
+    "network": "Statiq",
+    "powerOutput": "150 kW",
+    "image": "https://images.unsplash.com/photo-1503376780353-7e6692767b70",
+    "lastUpdated": "2026-02-19T10:30:00Z",
+    "charger": [
+      {
+        "id": "st_012_c01",
+        "name": "Charger 01",
+        "type": "AC",
+        "powerOutput": "22 kW",
+        "pricePerUnit": 20,
+        "isAvailable": true,
+        "connectorType": "Type 2"
+      },
+      {
+        "id": "st_012_c02",
+        "name": "Charger 02",
+        "type": "AC",
+        "powerOutput": "22 kW",
+        "pricePerUnit": 20,
+        "isAvailable": true,
+        "connectorType": "Type 2"
+      },
+      {
+        "id": "st_012_c03",
+        "name": "Charger 03",
+        "type": "AC",
+        "powerOutput": "22 kW",
+        "pricePerUnit": 20,
+        "isAvailable": true,
+        "connectorType": "Type 2"
+      },
+      {
+        "id": "st_012_c04",
+        "name": "Charger 04",
+        "type": "AC",
+        "powerOutput": "22 kW",
+        "pricePerUnit": 20,
+        "isAvailable": true,
+        "connectorType": "Type 2"
+      },
+      {
+        "id": "st_012_c05",
+        "name": "Charger 05",
+        "type": "AC",
+        "powerOutput": "22 kW",
+        "pricePerUnit": 20,
+        "isAvailable": false,
+        "connectorType": "Type 2"
+      },
+      {
+        "id": "st_012_c06",
+        "name": "Charger 06",
+        "type": "DC",
+        "powerOutput": "150 kW",
+        "pricePerUnit": 20,
+        "isAvailable": true,
+        "connectorType": "CCS2"
+      },
+      {
+        "id": "st_012_c07",
+        "name": "Charger 07",
+        "type": "DC",
+        "powerOutput": "150 kW",
+        "pricePerUnit": 20,
+        "isAvailable": true,
+        "connectorType": "CHAdeMO"
+      },
+      {
+        "id": "st_012_c08",
+        "name": "Charger 08",
+        "type": "DC",
+        "powerOutput": "150 kW",
+        "pricePerUnit": 20,
+        "isAvailable": true,
+        "connectorType": "CCS2"
+      },
+      {
+        "id": "st_012_c09",
+        "name": "Charger 09",
+        "type": "DC",
+        "powerOutput": "150 kW",
+        "pricePerUnit": 20,
+        "isAvailable": true,
+        "connectorType": "CHAdeMO"
+      },
+      {
+        "id": "st_012_c10",
+        "name": "Charger 10",
+        "type": "DC",
+        "powerOutput": "150 kW",
+        "pricePerUnit": 20,
+        "isAvailable": false,
+        "connectorType": "CCS2"
+      }
+    ]
+  },
+  {
+    "id": "st_013",
+    "name": "Fortum Charge - Sodala",
+    "address": "Sodala, Near SMS Hospital, Jaipur",
+    "latitude": 26.905,
+    "longitude": 75.776,
+    "pricePerUnit": 13,
+    "totalSlots": 5,
+    "availableSlots": 3,
+    "connectors": 3,
+    "chargerTypes": [
+      "AC",
+      "DC"
+    ],
+    "isAvailable": true,
+    "rating": 4.3,
+    "totalRatings": 94,
+    "operatingHours": "24/7",
+    "amenities": [
+      "Hospital Nearby",
+      "Parking",
+      "Restroom"
+    ],
+    "network": "Fortum",
+    "powerOutput": "50 kW",
+    "image": "https://images.unsplash.com/photo-1551836022-d5d88e9218df",
+    "lastUpdated": "2026-02-19T10:30:00Z",
+    "charger": [
+      {
+        "id": "st_013_c01",
+        "name": "Charger 01",
+        "type": "AC",
+        "powerOutput": "22 kW",
+        "pricePerUnit": 13,
+        "isAvailable": true,
+        "connectorType": "Type 2"
+      },
+      {
+        "id": "st_013_c02",
+        "name": "Charger 02",
+        "type": "AC",
+        "powerOutput": "22 kW",
+        "pricePerUnit": 13,
+        "isAvailable": false,
+        "connectorType": "Type 2"
+      },
+      {
+        "id": "st_013_c03",
+        "name": "Charger 03",
+        "type": "DC",
+        "powerOutput": "50 kW",
+        "pricePerUnit": 13,
+        "isAvailable": true,
+        "connectorType": "CCS2"
+      },
+      {
+        "id": "st_013_c04",
+        "name": "Charger 04",
+        "type": "DC",
+        "powerOutput": "50 kW",
+        "pricePerUnit": 13,
+        "isAvailable": true,
+        "connectorType": "CHAdeMO"
+      },
+      {
+        "id": "st_013_c05",
+        "name": "Charger 05",
+        "type": "DC",
+        "powerOutput": "50 kW",
+        "pricePerUnit": 13,
+        "isAvailable": false,
+        "connectorType": "CCS2"
+      }
+    ]
+  },
+  {
+    "id": "st_014",
+    "name": "Ather Grid - Jawahar Nagar",
+    "address": "Jawahar Nagar, Jaipur",
+    "latitude": 26.918,
+    "longitude": 75.805,
+    "pricePerUnit": 12,
+    "totalSlots": 4,
+    "availableSlots": 4,
+    "connectors": 4,
+    "chargerTypes": [
+      "AC"
+    ],
+    "isAvailable": true,
+    "rating": 4.6,
+    "totalRatings": 108,
+    "operatingHours": "7 AM - 11 PM",
+    "amenities": [
+      "Cafe",
+      "Parking",
+      "WiFi"
+    ],
+    "network": "Ather",
+    "powerOutput": "22 kW",
+    "image": "https://images.unsplash.com/photo-1593941707882-a5bac6861d75",
+    "lastUpdated": "2026-02-19T10:30:00Z",
+    "charger": [
+      {
+        "id": "st_014_c01",
+        "name": "Charger 01",
+        "type": "AC",
+        "powerOutput": "22 kW",
+        "pricePerUnit": 12,
+        "isAvailable": true,
+        "connectorType": "Type 2"
+      },
+      {
+        "id": "st_014_c02",
+        "name": "Charger 02",
+        "type": "AC",
+        "powerOutput": "22 kW",
+        "pricePerUnit": 12,
+        "isAvailable": true,
+        "connectorType": "Type 2"
+      },
+      {
+        "id": "st_014_c03",
+        "name": "Charger 03",
+        "type": "AC",
+        "powerOutput": "22 kW",
+        "pricePerUnit": 12,
+        "isAvailable": true,
+        "connectorType": "Type 2"
+      },
+      {
+        "id": "st_014_c04",
+        "name": "Charger 04",
+        "type": "AC",
+        "powerOutput": "22 kW",
+        "pricePerUnit": 12,
+        "isAvailable": true,
+        "connectorType": "Type 2"
+      }
+    ]
+  },
+  {
+    "id": "st_015",
+    "name": "Tata Power - Amrapali Circle",
+    "address": "Amrapali Circle, Vaishali Nagar, Jaipur",
+    "latitude": 26.908,
+    "longitude": 75.742,
+    "pricePerUnit": 17,
+    "totalSlots": 6,
+    "availableSlots": 0,
+    "connectors": 0,
+    "chargerTypes": [
+      "AC",
+      "DC"
+    ],
+    "isAvailable": false,
+    "rating": 4.2,
+    "totalRatings": 132,
+    "operatingHours": "24/7",
+    "amenities": [
+      "Parking",
+      "Security",
+      "Restroom"
+    ],
+    "network": "Tata Power",
+    "powerOutput": "100 kW",
+    "image": "https://images.unsplash.com/photo-1551836022-d5d88e9218df",
+    "lastUpdated": "2026-02-19T10:30:00Z",
+    "charger": [
+      {
+        "id": "st_015_c01",
+        "name": "Charger 01",
+        "type": "AC",
+        "powerOutput": "22 kW",
+        "pricePerUnit": 17,
+        "isAvailable": false,
+        "connectorType": "Type 2"
+      },
+      {
+        "id": "st_015_c02",
+        "name": "Charger 02",
+        "type": "AC",
+        "powerOutput": "22 kW",
+        "pricePerUnit": 17,
+        "isAvailable": false,
+        "connectorType": "Type 2"
+      },
+      {
+        "id": "st_015_c03",
+        "name": "Charger 03",
+        "type": "AC",
+        "powerOutput": "22 kW",
+        "pricePerUnit": 17,
+        "isAvailable": false,
+        "connectorType": "Type 2"
+      },
+      {
+        "id": "st_015_c04",
+        "name": "Charger 04",
+        "type": "DC",
+        "powerOutput": "100 kW",
+        "pricePerUnit": 17,
+        "isAvailable": false,
+        "connectorType": "CCS2"
+      },
+      {
+        "id": "st_015_c05",
+        "name": "Charger 05",
+        "type": "DC",
+        "powerOutput": "100 kW",
+        "pricePerUnit": 17,
+        "isAvailable": false,
+        "connectorType": "CHAdeMO"
+      },
+      {
+        "id": "st_015_c06",
+        "name": "Charger 06",
+        "type": "DC",
+        "powerOutput": "100 kW",
+        "pricePerUnit": 17,
+        "isAvailable": false,
+        "connectorType": "CCS2"
+      }
+    ]
+  },
+  {
+    "id": "st_016",
+    "name": "REIL Station - Pratap Nagar",
+    "address": "Pratap Nagar, Sanganer, Jaipur",
+    "latitude": 26.818,
+    "longitude": 75.823,
+    "pricePerUnit": 9,
+    "totalSlots": 8,
+    "availableSlots": 6,
+    "connectors": 6,
+    "chargerTypes": [
+      "AC",
+      "DC"
+    ],
+    "isAvailable": true,
+    "rating": 4.5,
+    "totalRatings": 178,
+    "operatingHours": "24/7",
+    "amenities": [
+      "Parking",
+      "Security",
+      "WiFi",
+      "Restroom"
+    ],
+    "network": "REIL",
+    "powerOutput": "150 kW",
+    "image": "https://images.unsplash.com/photo-1592833159155-c62df1b65634",
+    "lastUpdated": "2026-02-19T10:30:00Z",
+    "charger": [
+      {
+        "id": "st_016_c01",
+        "name": "Charger 01",
+        "type": "AC",
+        "powerOutput": "22 kW",
+        "pricePerUnit": 9,
+        "isAvailable": true,
+        "connectorType": "Type 2"
+      },
+      {
+        "id": "st_016_c02",
+        "name": "Charger 02",
+        "type": "AC",
+        "powerOutput": "22 kW",
+        "pricePerUnit": 9,
+        "isAvailable": true,
+        "connectorType": "Type 2"
+      },
+      {
+        "id": "st_016_c03",
+        "name": "Charger 03",
+        "type": "AC",
+        "powerOutput": "22 kW",
+        "pricePerUnit": 9,
+        "isAvailable": true,
+        "connectorType": "Type 2"
+      },
+      {
+        "id": "st_016_c04",
+        "name": "Charger 04",
+        "type": "AC",
+        "powerOutput": "22 kW",
+        "pricePerUnit": 9,
+        "isAvailable": false,
+        "connectorType": "Type 2"
+      },
+      {
+        "id": "st_016_c05",
+        "name": "Charger 05",
+        "type": "DC",
+        "powerOutput": "150 kW",
+        "pricePerUnit": 9,
+        "isAvailable": true,
+        "connectorType": "CCS2"
+      },
+      {
+        "id": "st_016_c06",
+        "name": "Charger 06",
+        "type": "DC",
+        "powerOutput": "150 kW",
+        "pricePerUnit": 9,
+        "isAvailable": true,
+        "connectorType": "CHAdeMO"
+      },
+      {
+        "id": "st_016_c07",
+        "name": "Charger 07",
+        "type": "DC",
+        "powerOutput": "150 kW",
+        "pricePerUnit": 9,
+        "isAvailable": true,
+        "connectorType": "CCS2"
+      },
+      {
+        "id": "st_016_c08",
+        "name": "Charger 08",
+        "type": "DC",
+        "powerOutput": "150 kW",
+        "pricePerUnit": 9,
+        "isAvailable": false,
+        "connectorType": "CHAdeMO"
+      }
+    ]
+  },
+  {
+    "id": "st_017",
+    "name": "Statiq - Gaurav Tower",
+    "address": "Gaurav Tower, Malviya Nagar, Jaipur",
+    "latitude": 26.859,
+    "longitude": 75.802,
+    "pricePerUnit": 15,
+    "totalSlots": 6,
+    "availableSlots": 2,
+    "connectors": 2,
+    "chargerTypes": [
+      "AC",
+      "DC"
+    ],
+    "isAvailable": true,
+    "rating": 4.4,
+    "totalRatings": 221,
+    "operatingHours": "9 AM - 10 PM",
+    "amenities": [
+      "Mall",
+      "Parking",
+      "Food Court",
+      "WiFi"
+    ],
+    "network": "Statiq",
+    "powerOutput": "50 kW",
+    "image": "https://images.unsplash.com/photo-1628177142898-93e36e4e3c2f",
+    "lastUpdated": "2026-02-19T10:30:00Z",
+    "charger": [
+      {
+        "id": "st_017_c01",
+        "name": "Charger 01",
+        "type": "AC",
+        "powerOutput": "22 kW",
+        "pricePerUnit": 15,
+        "isAvailable": true,
+        "connectorType": "Type 2"
+      },
+      {
+        "id": "st_017_c02",
+        "name": "Charger 02",
+        "type": "AC",
+        "powerOutput": "22 kW",
+        "pricePerUnit": 15,
+        "isAvailable": false,
+        "connectorType": "Type 2"
+      },
+      {
+        "id": "st_017_c03",
+        "name": "Charger 03",
+        "type": "AC",
+        "powerOutput": "22 kW",
+        "pricePerUnit": 15,
+        "isAvailable": false,
+        "connectorType": "Type 2"
+      },
+      {
+        "id": "st_017_c04",
+        "name": "Charger 04",
+        "type": "DC",
+        "powerOutput": "50 kW",
+        "pricePerUnit": 15,
+        "isAvailable": true,
+        "connectorType": "CCS2"
+      },
+      {
+        "id": "st_017_c05",
+        "name": "Charger 05",
+        "type": "DC",
+        "powerOutput": "50 kW",
+        "pricePerUnit": 15,
+        "isAvailable": false,
+        "connectorType": "CHAdeMO"
+      },
+      {
+        "id": "st_017_c06",
+        "name": "Charger 06",
+        "type": "DC",
+        "powerOutput": "50 kW",
+        "pricePerUnit": 15,
+        "isAvailable": false,
+        "connectorType": "CCS2"
+      }
+    ]
+  },
+  {
+    "id": "st_018",
+    "name": "Charge Zone - Ajmer Road",
+    "address": "Ajmer Road, Near Heera Nagar, Jaipur",
+    "latitude": 26.902,
+    "longitude": 75.721,
+    "pricePerUnit": 11,
+    "totalSlots": 5,
+    "availableSlots": 3,
+    "connectors": 3,
+    "chargerTypes": [
+      "DC"
+    ],
+    "isAvailable": true,
+    "rating": 4.0,
+    "totalRatings": 63,
+    "operatingHours": "6 AM - 11 PM",
+    "amenities": [
+      "Parking",
+      "Restroom"
+    ],
+    "network": "Charge Zone",
+    "powerOutput": "60 kW",
+    "image": "https://images.unsplash.com/photo-1581091215367-59ab6f7bcb33",
+    "lastUpdated": "2026-02-19T10:30:00Z",
+    "charger": [
+      {
+        "id": "st_018_c01",
+        "name": "Charger 01",
+        "type": "DC",
+        "powerOutput": "60 kW",
+        "pricePerUnit": 11,
+        "isAvailable": true,
+        "connectorType": "CCS2"
+      },
+      {
+        "id": "st_018_c02",
+        "name": "Charger 02",
+        "type": "DC",
+        "powerOutput": "60 kW",
+        "pricePerUnit": 11,
+        "isAvailable": true,
+        "connectorType": "CHAdeMO"
+      },
+      {
+        "id": "st_018_c03",
+        "name": "Charger 03",
+        "type": "DC",
+        "powerOutput": "60 kW",
+        "pricePerUnit": 11,
+        "isAvailable": true,
+        "connectorType": "CCS2"
+      },
+      {
+        "id": "st_018_c04",
+        "name": "Charger 04",
+        "type": "DC",
+        "powerOutput": "60 kW",
+        "pricePerUnit": 11,
+        "isAvailable": false,
+        "connectorType": "CHAdeMO"
+      },
+      {
+        "id": "st_018_c05",
+        "name": "Charger 05",
+        "type": "DC",
+        "powerOutput": "60 kW",
+        "pricePerUnit": 11,
+        "isAvailable": false,
+        "connectorType": "CCS2"
+      }
+    ]
+  },
+  {
+    "id": "st_019",
+    "name": "Fortum - Jhotwara Road",
+    "address": "Jhotwara Industrial Area, Jaipur",
+    "latitude": 26.945,
+    "longitude": 75.765,
+    "pricePerUnit": 10,
+    "totalSlots": 8,
+    "availableSlots": 5,
+    "connectors": 5,
+    "chargerTypes": [
+      "AC",
+      "DC"
+    ],
+    "isAvailable": true,
+    "rating": 4.2,
+    "totalRatings": 87,
+    "operatingHours": "24/7",
+    "amenities": [
+      "Industrial Area",
+      "Parking",
+      "Security",
+      "Restroom"
+    ],
+    "network": "Fortum",
+    "powerOutput": "100 kW",
+    "image": "https://images.unsplash.com/photo-1551836022-d5d88e9218df",
+    "lastUpdated": "2026-02-19T10:30:00Z",
+    "charger": [
+      {
+        "id": "st_019_c01",
+        "name": "Charger 01",
+        "type": "AC",
+        "powerOutput": "22 kW",
+        "pricePerUnit": 10,
+        "isAvailable": true,
+        "connectorType": "Type 2"
+      },
+      {
+        "id": "st_019_c02",
+        "name": "Charger 02",
+        "type": "AC",
+        "powerOutput": "22 kW",
+        "pricePerUnit": 10,
+        "isAvailable": true,
+        "connectorType": "Type 2"
+      },
+      {
+        "id": "st_019_c03",
+        "name": "Charger 03",
+        "type": "AC",
+        "powerOutput": "22 kW",
+        "pricePerUnit": 10,
+        "isAvailable": false,
+        "connectorType": "Type 2"
+      },
+      {
+        "id": "st_019_c04",
+        "name": "Charger 04",
+        "type": "AC",
+        "powerOutput": "22 kW",
+        "pricePerUnit": 10,
+        "isAvailable": false,
+        "connectorType": "Type 2"
+      },
+      {
+        "id": "st_019_c05",
+        "name": "Charger 05",
+        "type": "DC",
+        "powerOutput": "100 kW",
+        "pricePerUnit": 10,
+        "isAvailable": true,
+        "connectorType": "CCS2"
+      },
+      {
+        "id": "st_019_c06",
+        "name": "Charger 06",
+        "type": "DC",
+        "powerOutput": "100 kW",
+        "pricePerUnit": 10,
+        "isAvailable": true,
+        "connectorType": "CHAdeMO"
+      },
+      {
+        "id": "st_019_c07",
+        "name": "Charger 07",
+        "type": "DC",
+        "powerOutput": "100 kW",
+        "pricePerUnit": 10,
+        "isAvailable": true,
+        "connectorType": "CCS2"
+      },
+      {
+        "id": "st_019_c08",
+        "name": "Charger 08",
+        "type": "DC",
+        "powerOutput": "100 kW",
+        "pricePerUnit": 10,
+        "isAvailable": false,
+        "connectorType": "CHAdeMO"
+      }
+    ]
+  },
+  {
+    "id": "st_020",
+    "name": "Ather Grid - Civil Lines",
+    "address": "Civil Lines, Near Collectorate, Jaipur",
+    "latitude": 26.931,
+    "longitude": 75.812,
+    "pricePerUnit": 13,
+    "totalSlots": 4,
+    "availableSlots": 0,
+    "connectors": 0,
+    "chargerTypes": [
+      "AC"
+    ],
+    "isAvailable": false,
+    "rating": 3.8,
+    "totalRatings": 45,
+    "operatingHours": "8 AM - 8 PM",
+    "amenities": [
+      "Parking"
+    ],
+    "network": "Ather",
+    "powerOutput": "22 kW",
+    "image": "https://images.unsplash.com/photo-1593941707882-a5bac6861d75",
+    "lastUpdated": "2026-02-19T10:30:00Z",
+    "charger": [
+      {
+        "id": "st_020_c01",
+        "name": "Charger 01",
+        "type": "AC",
+        "powerOutput": "22 kW",
+        "pricePerUnit": 13,
+        "isAvailable": false,
+        "connectorType": "Type 2"
+      },
+      {
+        "id": "st_020_c02",
+        "name": "Charger 02",
+        "type": "AC",
+        "powerOutput": "22 kW",
+        "pricePerUnit": 13,
+        "isAvailable": false,
+        "connectorType": "Type 2"
+      },
+      {
+        "id": "st_020_c03",
+        "name": "Charger 03",
+        "type": "AC",
+        "powerOutput": "22 kW",
+        "pricePerUnit": 13,
+        "isAvailable": false,
+        "connectorType": "Type 2"
+      },
+      {
+        "id": "st_020_c04",
+        "name": "Charger 04",
+        "type": "AC",
+        "powerOutput": "22 kW",
+        "pricePerUnit": 13,
+        "isAvailable": false,
+        "connectorType": "Type 2"
+      }
+    ]
+  },
+  {
+    "id": "st_021",
+    "name": "Tata Power - Bapu Nagar",
+    "address": "Bapu Nagar, Jaipur",
+    "latitude": 26.898,
+    "longitude": 75.831,
+    "pricePerUnit": 16,
+    "totalSlots": 6,
+    "availableSlots": 4,
+    "connectors": 4,
+    "chargerTypes": [
+      "AC",
+      "DC"
+    ],
+    "isAvailable": true,
+    "rating": 4.5,
+    "totalRatings": 167,
+    "operatingHours": "24/7",
+    "amenities": [
+      "Parking",
+      "Security",
+      "WiFi",
+      "Restroom"
+    ],
+    "network": "Tata Power",
+    "powerOutput": "100 kW",
+    "image": "https://images.unsplash.com/photo-1551836022-d5d88e9218df",
+    "lastUpdated": "2026-02-19T10:30:00Z",
+    "charger": [
+      {
+        "id": "st_021_c01",
+        "name": "Charger 01",
+        "type": "AC",
+        "powerOutput": "22 kW",
+        "pricePerUnit": 16,
+        "isAvailable": true,
+        "connectorType": "Type 2"
+      },
+      {
+        "id": "st_021_c02",
+        "name": "Charger 02",
+        "type": "AC",
+        "powerOutput": "22 kW",
+        "pricePerUnit": 16,
+        "isAvailable": true,
+        "connectorType": "Type 2"
+      },
+      {
+        "id": "st_021_c03",
+        "name": "Charger 03",
+        "type": "AC",
+        "powerOutput": "22 kW",
+        "pricePerUnit": 16,
+        "isAvailable": false,
+        "connectorType": "Type 2"
+      },
+      {
+        "id": "st_021_c04",
+        "name": "Charger 04",
+        "type": "DC",
+        "powerOutput": "100 kW",
+        "pricePerUnit": 16,
+        "isAvailable": true,
+        "connectorType": "CCS2"
+      },
+      {
+        "id": "st_021_c05",
+        "name": "Charger 05",
+        "type": "DC",
+        "powerOutput": "100 kW",
+        "pricePerUnit": 16,
+        "isAvailable": true,
+        "connectorType": "CHAdeMO"
+      },
+      {
+        "id": "st_021_c06",
+        "name": "Charger 06",
+        "type": "DC",
+        "powerOutput": "100 kW",
+        "pricePerUnit": 16,
+        "isAvailable": false,
+        "connectorType": "CCS2"
+      }
+    ]
+  },
+  {
+    "id": "st_022",
+    "name": "Statiq - Riddhi Siddhi Circle",
+    "address": "Riddhi Siddhi Circle, Gopalpura Bypass, Jaipur",
+    "latitude": 26.872,
+    "longitude": 75.789,
+    "pricePerUnit": 15,
+    "totalSlots": 8,
+    "availableSlots": 6,
+    "connectors": 6,
+    "chargerTypes": [
+      "AC",
+      "DC"
+    ],
+    "isAvailable": true,
+    "rating": 4.7,
+    "totalRatings": 289,
+    "operatingHours": "24/7",
+    "amenities": [
+      "Parking",
+      "Food Court",
+      "WiFi",
+      "Restroom",
+      "Security"
+    ],
+    "network": "Statiq",
+    "powerOutput": "150 kW",
+    "image": "https://images.unsplash.com/photo-1628177142898-93e36e4e3c2f",
+    "lastUpdated": "2026-02-19T10:30:00Z",
+    "charger": [
+      {
+        "id": "st_022_c01",
+        "name": "Charger 01",
+        "type": "AC",
+        "powerOutput": "22 kW",
+        "pricePerUnit": 15,
+        "isAvailable": true,
+        "connectorType": "Type 2"
+      },
+      {
+        "id": "st_022_c02",
+        "name": "Charger 02",
+        "type": "AC",
+        "powerOutput": "22 kW",
+        "pricePerUnit": 15,
+        "isAvailable": true,
+        "connectorType": "Type 2"
+      },
+      {
+        "id": "st_022_c03",
+        "name": "Charger 03",
+        "type": "AC",
+        "powerOutput": "22 kW",
+        "pricePerUnit": 15,
+        "isAvailable": true,
+        "connectorType": "Type 2"
+      },
+      {
+        "id": "st_022_c04",
+        "name": "Charger 04",
+        "type": "AC",
+        "powerOutput": "22 kW",
+        "pricePerUnit": 15,
+        "isAvailable": false,
+        "connectorType": "Type 2"
+      },
+      {
+        "id": "st_022_c05",
+        "name": "Charger 05",
+        "type": "DC",
+        "powerOutput": "150 kW",
+        "pricePerUnit": 15,
+        "isAvailable": true,
+        "connectorType": "CCS2"
+      },
+      {
+        "id": "st_022_c06",
+        "name": "Charger 06",
+        "type": "DC",
+        "powerOutput": "150 kW",
+        "pricePerUnit": 15,
+        "isAvailable": true,
+        "connectorType": "CHAdeMO"
+      },
+      {
+        "id": "st_022_c07",
+        "name": "Charger 07",
+        "type": "DC",
+        "powerOutput": "150 kW",
+        "pricePerUnit": 15,
+        "isAvailable": true,
+        "connectorType": "CCS2"
+      },
+      {
+        "id": "st_022_c08",
+        "name": "Charger 08",
+        "type": "DC",
+        "powerOutput": "150 kW",
+        "pricePerUnit": 15,
+        "isAvailable": false,
+        "connectorType": "CHAdeMO"
+      }
+    ]
+  },
+  {
+    "id": "st_023",
+    "name": "REIL - Nirman Nagar",
+    "address": "Nirman Nagar, Ajmer Road, Jaipur",
+    "latitude": 26.889,
+    "longitude": 75.752,
+    "pricePerUnit": 9,
+    "totalSlots": 10,
+    "availableSlots": 8,
+    "connectors": 8,
+    "chargerTypes": [
+      "AC",
+      "DC"
+    ],
+    "isAvailable": true,
+    "rating": 4.6,
+    "totalRatings": 203,
+    "operatingHours": "24/7",
+    "amenities": [
+      "Parking",
+      "Security",
+      "Restroom",
+      "WiFi"
+    ],
+    "network": "REIL",
+    "powerOutput": "150 kW",
+    "image": "https://images.unsplash.com/photo-1592833159155-c62df1b65634",
+    "lastUpdated": "2026-02-19T10:30:00Z",
+    "charger": [
+      {
+        "id": "st_023_c01",
+        "name": "Charger 01",
+        "type": "AC",
+        "powerOutput": "22 kW",
+        "pricePerUnit": 9,
+        "isAvailable": true,
+        "connectorType": "Type 2"
+      },
+      {
+        "id": "st_023_c02",
+        "name": "Charger 02",
+        "type": "AC",
+        "powerOutput": "22 kW",
+        "pricePerUnit": 9,
+        "isAvailable": true,
+        "connectorType": "Type 2"
+      },
+      {
+        "id": "st_023_c03",
+        "name": "Charger 03",
+        "type": "AC",
+        "powerOutput": "22 kW",
+        "pricePerUnit": 9,
+        "isAvailable": true,
+        "connectorType": "Type 2"
+      },
+      {
+        "id": "st_023_c04",
+        "name": "Charger 04",
+        "type": "AC",
+        "powerOutput": "22 kW",
+        "pricePerUnit": 9,
+        "isAvailable": true,
+        "connectorType": "Type 2"
+      },
+      {
+        "id": "st_023_c05",
+        "name": "Charger 05",
+        "type": "AC",
+        "powerOutput": "22 kW",
+        "pricePerUnit": 9,
+        "isAvailable": false,
+        "connectorType": "Type 2"
+      },
+      {
+        "id": "st_023_c06",
+        "name": "Charger 06",
+        "type": "DC",
+        "powerOutput": "150 kW",
+        "pricePerUnit": 9,
+        "isAvailable": true,
+        "connectorType": "CCS2"
+      },
+      {
+        "id": "st_023_c07",
+        "name": "Charger 07",
+        "type": "DC",
+        "powerOutput": "150 kW",
+        "pricePerUnit": 9,
+        "isAvailable": true,
+        "connectorType": "CHAdeMO"
+      },
+      {
+        "id": "st_023_c08",
+        "name": "Charger 08",
+        "type": "DC",
+        "powerOutput": "150 kW",
+        "pricePerUnit": 9,
+        "isAvailable": true,
+        "connectorType": "CCS2"
+      },
+      {
+        "id": "st_023_c09",
+        "name": "Charger 09",
+        "type": "DC",
+        "powerOutput": "150 kW",
+        "pricePerUnit": 9,
+        "isAvailable": true,
+        "connectorType": "CHAdeMO"
+      },
+      {
+        "id": "st_023_c10",
+        "name": "Charger 10",
+        "type": "DC",
+        "powerOutput": "150 kW",
+        "pricePerUnit": 9,
+        "isAvailable": false,
+        "connectorType": "CCS2"
+      }
+    ]
+  },
+  {
+    "id": "st_024",
+    "name": "Charge Zone - Shipra Path",
+    "address": "Shipra Path, Mansarovar, Jaipur",
+    "latitude": 26.861,
+    "longitude": 75.771,
+    "pricePerUnit": 11,
+    "totalSlots": 5,
+    "availableSlots": 2,
+    "connectors": 2,
+    "chargerTypes": [
+      "AC",
+      "DC"
+    ],
+    "isAvailable": true,
+    "rating": 4.1,
+    "totalRatings": 91,
+    "operatingHours": "6 AM - 12 AM",
+    "amenities": [
+      "Parking",
+      "Restroom",
+      "Cafe"
+    ],
+    "network": "Charge Zone",
+    "powerOutput": "60 kW",
+    "image": "https://images.unsplash.com/photo-1581091215367-59ab6f7bcb33",
+    "lastUpdated": "2026-02-19T10:30:00Z",
+    "charger": [
+      {
+        "id": "st_024_c01",
+        "name": "Charger 01",
+        "type": "AC",
+        "powerOutput": "22 kW",
+        "pricePerUnit": 11,
+        "isAvailable": true,
+        "connectorType": "Type 2"
+      },
+      {
+        "id": "st_024_c02",
+        "name": "Charger 02",
+        "type": "AC",
+        "powerOutput": "22 kW",
+        "pricePerUnit": 11,
+        "isAvailable": false,
+        "connectorType": "Type 2"
+      },
+      {
+        "id": "st_024_c03",
+        "name": "Charger 03",
+        "type": "DC",
+        "powerOutput": "60 kW",
+        "pricePerUnit": 11,
+        "isAvailable": true,
+        "connectorType": "CCS2"
+      },
+      {
+        "id": "st_024_c04",
+        "name": "Charger 04",
+        "type": "DC",
+        "powerOutput": "60 kW",
+        "pricePerUnit": 11,
+        "isAvailable": false,
+        "connectorType": "CHAdeMO"
+      },
+      {
+        "id": "st_024_c05",
+        "name": "Charger 05",
+        "type": "DC",
+        "powerOutput": "60 kW",
+        "pricePerUnit": 11,
+        "isAvailable": false,
+        "connectorType": "CCS2"
+      }
+    ]
+  },
+  {
+    "id": "st_025",
+    "name": "Fortum - Shyam Nagar",
+    "address": "Shyam Nagar, Nirman Nagar, Jaipur",
+    "latitude": 26.895,
+    "longitude": 75.768,
+    "pricePerUnit": 14,
+    "totalSlots": 6,
+    "availableSlots": 3,
+    "connectors": 3,
+    "chargerTypes": [
+      "AC",
+      "DC"
+    ],
+    "isAvailable": true,
+    "rating": 4.3,
+    "totalRatings": 119,
+    "operatingHours": "7 AM - 11 PM",
+    "amenities": [
+      "Parking",
+      "WiFi",
+      "Restroom"
+    ],
+    "network": "Fortum",
+    "powerOutput": "50 kW",
+    "image": "https://images.unsplash.com/photo-1551836022-d5d88e9218df",
+    "lastUpdated": "2026-02-19T10:30:00Z",
+    "charger": [
+      {
+        "id": "st_025_c01",
+        "name": "Charger 01",
+        "type": "AC",
+        "powerOutput": "22 kW",
+        "pricePerUnit": 14,
+        "isAvailable": true,
+        "connectorType": "Type 2"
+      },
+      {
+        "id": "st_025_c02",
+        "name": "Charger 02",
+        "type": "AC",
+        "powerOutput": "22 kW",
+        "pricePerUnit": 14,
+        "isAvailable": false,
+        "connectorType": "Type 2"
+      },
+      {
+        "id": "st_025_c03",
+        "name": "Charger 03",
+        "type": "AC",
+        "powerOutput": "22 kW",
+        "pricePerUnit": 14,
+        "isAvailable": false,
+        "connectorType": "Type 2"
+      },
+      {
+        "id": "st_025_c04",
+        "name": "Charger 04",
+        "type": "DC",
+        "powerOutput": "50 kW",
+        "pricePerUnit": 14,
+        "isAvailable": true,
+        "connectorType": "CCS2"
+      },
+      {
+        "id": "st_025_c05",
+        "name": "Charger 05",
+        "type": "DC",
+        "powerOutput": "50 kW",
+        "pricePerUnit": 14,
+        "isAvailable": true,
+        "connectorType": "CHAdeMO"
+      },
+      {
+        "id": "st_025_c06",
+        "name": "Charger 06",
+        "type": "DC",
+        "powerOutput": "50 kW",
+        "pricePerUnit": 14,
+        "isAvailable": false,
+        "connectorType": "CCS2"
+      }
+    ]
+  }
+]
